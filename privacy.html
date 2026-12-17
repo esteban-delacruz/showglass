@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShowGlass Privacy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="meta">ShowGlass, by Pulse Studios · Effective December 17, 2026</p>
+
+  <p>ShowGlass is built so that your collection stays yours. There is no account, and your inventory, deals and settings live on your phone. This page says exactly what stays on the phone, what leaves it, and why.</p>
+
+  <h2>The short version</h2>
+  <ul>
+    <li>No account, no sign-up, no email needed to use the app.</li>
+    <li>Your stacks, cards, costs, deals, receipts and settings are stored on your phone only. We don't have a server that holds them.</li>
+    <li>Your card photos never leave your phone, and neither do the photos you give your stacks.</li>
+    <li>The app sends us usage events and crash reports under a random id made for this install, so we can fix what breaks and decide what to build. They include the cards you scan, look up and want, and how you use the app, with your own amounts only as ranges. They never include your notes, names or photos. You can turn them off in Settings › Data.</li>
+    <li>We don't sell your data, show ads, or track you across other apps and websites.</li>
+    <li>A few services the app depends on receive limited technical data, listed below.</li>
+  </ul>
+
+  <h2>What stays on your phone</h2>
+  <p>Everything you put into the app is kept in a database on your device: your stacks (binders, cases, boxes and lots), the cards in them with quantity, condition, cost, asking price and notes, your deals and their receipts, your shows, a daily record of your inventory's total value, the price history of the cards you hold or want, and your settings. The app reads the camera to identify cards, and the frames it reads are processed on the phone and not stored or sent anywhere. A photo you give a stack, picked with your phone's own photo picker (the app gets only the photo you pick, and no access to your other photos) or taken with the camera, is kept small inside the app on your phone; when you remove it or delete the stack, it is deleted.</p>
+  <p>Each record carries an internal id, the time it was last changed and an id for the install that wrote it, so that a backup can be merged back correctly. These never leave the phone unless you make a backup.</p>
+
+  <h2>Usage events and crash reports</h2>
+  <p>To find what breaks and what's hard to use, the app sends events about what happens in it to PostHog, an analytics service that stores them for us in the United States. Each event carries a random id created for this install. It is not your name, email, phone number or Apple or Google account, and it isn't shared with other apps.</p>
+  <p><strong>What the events include</strong></p>
+  <ul>
+    <li>The cards you scan, look up, add, trade, sell, buy or put on your wishlist: the card, its set and number, language, version, condition, whether it's raw, graded or sealed, a graded card's grader and grade, and its market price as a range.</li>
+    <li>How you use the app: the screens you open, what you type in the card search (up to 40 characters), the scans the app wasn't sure about and what you picked, deals started, confirmed or discarded, exports, backups, shows and reports, the plans screen, and the notices the app showed you.</li>
+    <li>Your own amounts only as ranges, never exact: what you paid, your asking prices, a deal's total (for example "$100 to $500").</li>
+    <li>Your plan, the app's and the card catalog's versions, your phone's model and system version, the app's theme and card image packs, whether you were online, and about how many cards you hold, as a range.</li>
+    <li>Crash reports: what the app was doing when it failed, with your phone's model and system version.</li>
+  </ul>
+  <p><strong>What they never include:</strong> your notes, stack names, shop name or the show names you type; anything about the other person in a deal; photos or camera frames; your location; advertising ids. We don't use the events for advertising or to build profiles of people, and we don't sell them.</p>
+  <p>RevenueCat (below) sends its subscription events, such as a trial starting, a renewal or a cancellation, to the same analytics service under the same random id, so we can see which parts of the app lead people to subscribe.</p>
+  <p><strong>Turning them off.</strong> Settings › Data › "Share usage and crash reports". When it's off, the app sends no usage events and no crash reports.</p>
+  <p><strong>How long we keep them.</strong> 12 months, then they are deleted.</p>
+  <p><strong>Starting over.</strong> "Delete all data" (Settings › Data) gives the app a new random id, so events after it can't be connected to the ones before. Events already sent aren't tied to you, so we can't pick out one phone's events to delete them; they are deleted when they reach 12 months.</p>
+  <p><strong>Test builds.</strong> In beta test builds only, testers who agree can also send recordings of how they use the app. A recording is drawn as boxes and text, with the camera view, stack photos and anything typed hidden, and the app shows a mark while it records. The store versions of the app never record the screen.</p>
+
+  <h2>What else leaves your phone, and why</h2>
+  <ul>
+    <li><strong>Text recognition on Android (Google ML Kit).</strong> To read a card's name and number, the Android app uses Google's ML Kit, which runs on the phone. The card images stay on the phone, but ML Kit sends Google usage and performance metrics about the feature itself. Google's handling of that data is covered by Google's own terms and privacy policy. On iPhone, text is read by Apple's on-device frameworks.</li>
+    <li><strong>Purchases (RevenueCat, Apple and Google).</strong> Subscriptions are handled by the App Store or Google Play, through RevenueCat, a service that tells the app which plan you have. RevenueCat receives an anonymous customer id created for this install, your purchase history from the store, and basic device and app information, and shares its subscription events with our analytics service as described above. It does not receive your name or email from us. The app never sees or stores your payment details.</li>
+    <li><strong>App settings from RevenueCat.</strong> The app reads a few settings, such as the free plan's daily deal limit, from RevenueCat, and keeps the last values on the phone.</li>
+    <li><strong>Card data and price downloads.</strong> The app downloads card data, recognition data, optional card image packs and daily price files. These are the same files for everyone; downloading them reveals your IP address and device type to the server that hosts them, as any download does, and nothing about your collection is sent.</li>
+    <li><strong>Price and lookup links.</strong> When you tap a price link (for example eBay sold listings, TCGplayer or PriceCharting) or a grader's certificate page, it opens in a browser tab inside the app, already filled in with the card's name or number. That site sees the visit like any other web visit and its own privacy policy applies. ShowGlass reads nothing back from the page.</li>
+    <li><strong>Emails you choose to send.</strong> "Contact support" and "Report a wrong price or card" open your own email app with a pre-filled message (for a report: the card, the price and its date). Nothing is sent unless you send it. In beta test builds only, the support email also includes the install's anonymous RevenueCat id, so a tester can be given access to paid features; store builds never include it.</li>
+    <li><strong>Things you share.</strong> Receipts, exports and backup files go wherever you send them through your phone's share sheet. What happens to them after that is up to you and the app or person you share with.</li>
+  </ul>
+
+  <h2>Prices</h2>
+  <p>Prices come from licensed data providers and are shown in US dollars with their date. Price data flows to your phone, never from it: the app doesn't report what you scan, own, buy or sell to any price provider.</p>
+
+  <h2>Backups</h2>
+  <ul>
+    <li><strong>Your phone's own backup.</strong> The app's database sits where iOS and Android back up app data, so a phone restore can bring it back. That backup is handled by Apple or Google under your account with them.</li>
+    <li><strong>Backup to a file.</strong> "Back up now" writes one file with your records (and no card photos or stack photos) and hands it to the share sheet. You decide where it goes. A phone restored from it shows each stack's icon until you give it a photo again.</li>
+    <li><strong>Cloud backup, if you turn it on.</strong> When this feature is available, you can choose to save the same backup file to your own iCloud or to the app's private folder in your Google Drive. It is off unless you turn it on. Google Drive needs you to sign in with Google so the app can write to its own folder; the app cannot see your other Drive files. We never receive a copy.</li>
+  </ul>
+
+  <h2>Notifications</h2>
+  <p>If you add a show, the app may ask to send you a reminder the day before. Reminders are scheduled on the phone. You can say no and everything else still works.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Settings › Data › "Delete all data" removes everything you made in the app from the phone: your stacks and their photos, cards, moves, deals and shows, your wishlist and goals, and the price and value history the app kept for you. It turns cloud backup off, cancels the shows' reminders, and gives the app a new random id for usage events (see above). It keeps your settings, the card catalog and today's count of free deals. Deleting the app removes everything it stored on the phone. Backup files you saved elsewhere, and your phone's own backups, are yours to delete. Your purchase belongs to your App Store or Google Play account and is not affected.</p>
+  <p>We don't hold your inventory or deals on a server. Beyond usage events, which are deleted when they reach 12 months, there is nothing of yours on our side to delete. To ask RevenueCat to delete the purchase record tied to your anonymous id, contact us at the address below.</p>
+
+  <h2>Children</h2>
+  <p>ShowGlass is rated for everyone, but it's made for people who buy, sell and trade cards, and it isn't designed for children.</p>
+  <p>The app doesn't know a user's age. If you're a parent and believe your child under 13 has used ShowGlass, turn off "Share usage and crash reports" on that phone (Settings › Data) so nothing more is sent. Events already sent can't be picked out by phone, and they're deleted when they reach 12 months. Email us and we'll help.</p>
+
+  <h2>Where this applies</h2>
+  <p>ShowGlass launches in the United States. If you have rights over your personal data under the law where you live, contact us and we'll help.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted here with a new effective date. A change that affects what leaves your phone will also be noted in the app's release notes.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:esteban.delacruz@pulsestudiosgames.com">esteban.delacruz@pulsestudiosgames.com</a></p>
+
+  <nav><a href="index.html">ShowGlass</a> · <a href="terms.html">Terms of Use</a></nav>
+</main>
+</body>
+</html>
